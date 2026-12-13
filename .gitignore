@@ -1,11 +1,12 @@
-# Executables
-bin/
-
-# CMake build directory
 build/
-
-# clangd cache
-.cache/
-
-# coverage data
-coverage/
+*.o
+*.out
+*.so
+*.so.*
+*.a
+*.la
+__pycache__/
+*.pyc
+.vscode/
+.idea/
+HANDOFF.md
